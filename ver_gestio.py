@@ -51,7 +51,7 @@ if valeur == 6:
       chemin.mkdir(exist_ok=True)  
       chemin=chemin /"liste_des-designeur.csv"
       chemin.touch(exist_ok=True) 
-head="NOM;TEL;TAILLE;AGE;ANNEE D'EXPERIENCE;RECIDE A" 
+head="NOM;TEL;MAIL;TAILLE;AGE;ANNEE D'EXPERIENCE;RECIDE A" 
 contenu=chemin.read_text()
 if head in contenu:
      print("head OK")
