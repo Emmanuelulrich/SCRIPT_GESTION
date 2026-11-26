@@ -13,13 +13,14 @@ valeur=int(input("Entrez le numero qui vous corespond:\n" \
 "5. employer\n" 
 "6. designeur: "
  ))
-nom=str(input("Entrez votre Nom complet: "))
+nom=str(input("Entrez votre Nom complet: ")).upper()
 tel=int(input("Entrez votre numero de telephone: "))
+mail=str(input("Entrez votre adresse mail: "))
 taille=float(input("Quel est votre taille: "))
 age=int(input(" Quel votre age: "))
 experience=int(input("Combien d'annee d'experience avez vous:"))
-recidance=str(input("Ou viez vous:"))
-chemin=Path("F:\\DOSSIER_ENT")
+recidance=str(input("Quel est votre adresse:"))
+chemin=Path("G:\\DOSSIER_ENT")
 if valeur== 1:
     chemin=chemin / dict["directeur"]
     chemin.mkdir(exist_ok=True)
@@ -56,7 +57,7 @@ if head in contenu:
      print("head OK")
 else:
      chemin.write_text(head)           
-nouveau=(f"\n{nom};{tel};{taille} m;{age} ans;{experience} ans;{recidance}")
+nouveau=(f"\n{nom};{tel};{mail};{taille} m;{age} ans;{experience} ans;{recidance}")
 ancien=chemin.read_text() 
 if nouveau in ancien:
      print(f"{nom} est deja ajoute".upper())
